@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ms. Seven — Clinical Research Coordinator Supervisor</title>
+<meta name="description" content="Ms. Seven — Clinical Research Coordinator Supervisor. 10+ years in multi-center trials, GCP compliance and data integrity.">
+<style>
+  :root{--bg:#070b16;--bg2:#0d1424;--card:rgba(255,255,255,.035);--card-h:rgba(255,255,255,.06);--border:rgba(255,255,255,.09);--text:#e8edf5;--muted:#93a1b8;--green:#3fb950;--emerald:#2ea043;--cyan:#39d0d8;--blue:#58a6ff;--purple:#bc8cff;--amber:#e3b341}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",Arial,sans-serif;line-height:1.75;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  .bg-grid{position:fixed;inset:0;z-index:-2;background-image:linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 78%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 78%)}
+  .orb{position:fixed;border-radius:50%;filter:blur(90px);z-index:-1;opacity:.45;pointer-events:none}
+  .orb.a{width:440px;height:440px;background:#166534;top:-150px;left:-120px}
+  .orb.b{width:380px;height:380px;background:#134e4a;top:35%;right:-150px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  a{color:inherit;text-decoration:none}
+  section{padding:88px 0;position:relative;scroll-margin-top:64px}
+  nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(7,11,22,.72);border-bottom:1px solid var(--border)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;font-size:18px;letter-spacing:.5px}
+  .logo span{background:linear-gradient(90deg,var(--green),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .nav-links{display:flex;gap:24px;font-size:14px;color:var(--muted)}
+  .nav-links a:hover{color:var(--green)}
+  @media(max-width:820px){.nav-links{display:none}}
+  .lang-switch{position:fixed;top:14px;right:18px;z-index:100;display:flex;gap:2px;padding:3px;border-radius:100px;background:rgba(255,255,255,.06);border:1px solid var(--border);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 4px 20px rgba(0,0,0,.3)}
+  .lang-switch button{border:0;background:transparent;color:var(--muted);font-size:12px;font-weight:750;letter-spacing:.5px;padding:6px 15px;border-radius:100px;cursor:pointer;transition:.25s;white-space:nowrap}
+  .lang-switch button:hover{color:var(--text)}
+  .lang-switch button.active{background:linear-gradient(100deg,var(--emerald),var(--cyan));color:#04120a;box-shadow:0 2px 12px rgba(46,160,67,.4)}
+  .hero{min-height:100vh;display:flex;align-items:center;position:relative;padding-top:70px}
+  .hero .wrap{width:100%}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--green);border:1px solid rgba(63,185,80,.35);background:rgba(63,185,80,.08);padding:6px 14px;border-radius:100px;margin-bottom:26px}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  .hero h1{font-size:clamp(42px,7vw,76px);line-height:1.1;font-weight:850;letter-spacing:-1.5px}
+  .hero h1 .grad{background:linear-gradient(100deg,var(--green) 0%,var(--cyan) 50%,var(--blue) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;animation:shine 6s linear infinite}
+  @keyframes shine{to{background-position:200% center}}
+  .type-line{font-size:clamp(17px,3vw,28px);font-weight:700;color:var(--text);margin-top:18px;min-height:42px}
+  .type-line .cursor{color:var(--green);animation:blink 1s step-end infinite}
+  @keyframes blink{50%{opacity:0}}
+  .hero p.desc{color:var(--muted);font-size:17px;max-width:680px;margin-top:24px}
+  .hero-actions{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:10px;font-weight:650;font-size:15px;transition:.25s}
+  .btn.primary{background:linear-gradient(100deg,var(--emerald),var(--cyan));color:#04120a;box-shadow:0 8px 30px rgba(46,160,67,.3)}
+  .btn.primary:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(46,160,67,.45)}
+  .btn.ghost{border:1px solid var(--border);background:var(--card);color:var(--text)}
+  .btn.ghost:hover{border-color:var(--green);background:var(--card-h);transform:translateY(-3px)}
+  .socials{display:flex;gap:16px;margin-top:30px}
+  .socials a{min-width:42px;height:42px;padding:0 12px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--muted);font-size:14px;transition:.25s}
+  .socials a:hover{color:var(--green);border-color:var(--green);transform:translateY(-3px)}
+  .scroll-hint{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);color:var(--muted);font-size:12px;letter-spacing:2px;animation:bob 2s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,10px)}}
+  .sec-head{margin-bottom:48px}
+  .sec-tag{color:var(--green);font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+  .sec-title{font-size:clamp(28px,4vw,40px);font-weight:800;margin-top:8px}
+  .sec-title em{font-style:normal;color:var(--muted);font-weight:400;font-size:.55em;margin-left:10px}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+  @media(max-width:820px){.about-grid{grid-template-columns:1fr}}
+  .about-text p{color:var(--muted);font-size:16px;margin-bottom:18px}
+  .about-text p b{color:var(--text)}
+  .quote{border-left:3px solid var(--cyan);padding:6px 0 6px 20px;margin:26px 0;color:var(--text);font-style:italic;font-size:17px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .stat{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:24px;transition:.25s}
+  .stat:hover{background:var(--card-h);border-color:var(--green);transform:translateY(-4px)}
+  .stat .num{font-size:40px;font-weight:850;line-height:1.1;background:linear-gradient(90deg,var(--green),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat .num .suffix{font-size:.5em;-webkit-text-fill-color:var(--cyan)}
+  .stat .num .cnt{background:linear-gradient(90deg,var(--green),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat .lbl{color:var(--muted);font-size:13px;margin-top:6px}
+  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:820px){.skills{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;transition:.3s;position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;inset:0;border-radius:16px;padding:1px;background:linear-gradient(140deg,var(--green),transparent 60%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:.3s}
+  .card:hover{transform:translateY(-6px);background:var(--card-h)} .card:hover::before{opacity:1}
+  .card .ico{font-size:30px;margin-bottom:14px}
+  .card h3{font-size:18px;margin-bottom:6px}
+  .card .sub{color:var(--muted);font-size:14px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .tag{font-size:12px;color:var(--cyan);border:1px solid rgba(57,208,216,.25);background:rgba(57,208,216,.07);padding:4px 10px;border-radius:6px}
+  .philosophy{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media(max-width:820px){.philosophy{grid-template-columns:1fr}}
+  .phil{display:flex;gap:18px;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px;transition:.25s}
+  .phil:hover{background:var(--card-h);transform:translateY(-4px)}
+  .phil .n{font-size:26px;flex-shrink:0} .phil h4{font-size:16px;margin-bottom:4px} .phil p{color:var(--muted);font-size:14px}
+  .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media(max-width:820px){.projects{grid-template-columns:1fr}}
+  .proj{display:block;color:inherit;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:26px;transition:.3s;position:relative}
+  .proj:hover{transform:translateY(-6px);border-color:var(--cyan);background:var(--card-h);box-shadow:0 16px 50px rgba(57,208,216,.1)}
+  .proj .ptop{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+  .proj h3{font-size:19px} .proj .arrow{color:var(--muted);transition:.25s}
+  .proj:hover .arrow{color:var(--cyan);transform:translate(3px,-3px)}
+  .proj p{color:var(--muted);font-size:14px}
+  .proj .kw{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+  .kw span{font-size:11px;color:var(--muted);background:rgba(255,255,255,.05);padding:3px 9px;border-radius:5px}
+  .proj .cta{display:inline-block;margin-top:16px;font-size:13px;font-weight:650;color:var(--cyan)}
+  .proj:hover .cta{text-decoration:underline}
+  .timeline{max-width:760px;margin:0 auto;position:relative}
+  .timeline::before{content:"";position:absolute;left:18px;top:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--green),var(--cyan),transparent)}
+  .tl{display:flex;gap:24px;margin-bottom:34px;position:relative}
+  .tl .node{width:38px;height:38px;border-radius:50%;background:var(--bg2);border:2px solid var(--green);display:grid;place-items:center;flex-shrink:0;z-index:1;font-size:16px}
+  .tl:nth-child(2) .node{border-color:var(--cyan)} .tl:nth-child(3) .node{border-color:var(--blue)} .tl:nth-child(4) .node{border-color:var(--purple)}
+  .tl .yr{color:var(--green);font-size:13px;font-weight:700;letter-spacing:1px}
+  .tl h4{font-size:17px;margin:4px 0} .tl p{color:var(--muted);font-size:14px}
+  footer{border-top:1px solid var(--border);padding:44px 0;text-align:center;color:var(--muted);font-size:14px}
+  footer .big{font-size:20px;font-weight:800;color:var(--text);margin-bottom:8px}
+  footer .big span{background:linear-gradient(90deg,var(--green),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.show{opacity:1;transform:none}
+</style></head>
+<body data-page="home">
+<div class="bg-grid"></div><div class="orb a"></div><div class="orb b"></div>
+<div class="lang-switch" role="group" aria-label="Language">
+  <button type="button" data-lang="en" class="active" onclick="setLang('en')">EN</button>
+  <button type="button" data-lang="zh" onclick="setLang('zh')">中文</button>
+</div>
+<nav><div class="wrap"><div class="logo">CRC<span> · Supervisor</span></div><div class="nav-links"><a href="#about" data-i18n="nav_about">About</a><a href="#skills" data-i18n="nav_exp">Expertise</a><a href="#philosophy" data-i18n="nav_phil">Philosophy</a><a href="#projects" data-i18n="nav_work">Work</a><a href="#opensource" data-i18n="nav_os">Open Source</a><a href="#timeline" data-i18n="nav_journey">Journey</a></div></div></nav>
+<section class="hero"><div class="wrap">
+<span class="badge"><span class="dot"></span><span data-i18n="badge">Open to collaboration · Clinical Research</span></span>
+<h1><span data-i18n="hello">Hello, I'm</span> <span class="grad" data-i18n="name">Ms. Seven</span></h1>
+<div class="type-line"><span id="typed"></span><span class="cursor">|</span></div>
+<p class="desc" data-i18n="desc">A decade at the frontline of clinical research. I turn complex protocols into executable, traceable, audit-ready operations — ensuring every visit, every consent, and every data point stands up to scrutiny.</p>
+<div class="hero-actions"><a href="#projects" class="btn primary" data-i18n="btn_work">View Selected Work</a><a href="#about" class="btn ghost" data-i18n="btn_more">Learn More</a></div>
+<div class="socials"><a href="https://github.com/ms-seven" aria-label="GitHub" title="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg></a><a href="mailto:362679022+ms-seven@users.noreply.github.com" aria-label="Email" data-i18n-title="mail_title" title="Email">✉️</a></div>
+</div><div class="scroll-hint">SCROLL ↓</div></section>
+<section id="about"><div class="wrap"><div class="about-grid">
+<div class="about-text reveal"><div class="sec-head"><div class="sec-tag" data-i18n="about_tag">01 / About</div><h2 class="sec-title"><span data-i18n="about_title">About Me</span> <em data-i18n="about_who">Who I Am</em></h2></div>
+<p data-i18n="about_p1" data-i18n-html="1">I am a <b>Clinical Research Coordinator (CRC) Supervisor</b> with <b>10+ years of experience</b>, specializing in <b>multi-center clinical trial operations</b>, <b>GCP-compliant systems</b>, and <b>end-to-end subject management</b>.</p><p data-i18n="about_p2">I excel at translating complex protocols into executable, traceable, audit-ready standard operations — from subject enrollment to database lock, and from ethics submission to regulatory inspection.</p>
+<div class="quote" data-i18n="about_quote">Subject safety and rights come first; data integrity and traceability are the lifeblood of clinical research.</div><p data-i18n="about_p3" data-i18n-html="1">I believe in <b>compliance as foundation, process as quality, and details as the difference between success and failure.</b></p></div>
+<div class="stats reveal"><div class="stat"><div class="num"><span class="cnt" data-count="10">0</span><span class="suffix">+</span></div><div class="lbl" data-i18n="s1">Years in Clinical Research</div></div><div class="stat"><div class="num"><span class="cnt" data-count="60">0</span><span class="suffix">+</span></div><div class="lbl" data-i18n="s2">Clinical Trials Supported</div></div><div class="stat"><div class="num"><span class="cnt" data-count="1500">0</span><span class="suffix">+</span></div><div class="lbl" data-i18n="s3">Subjects Managed</div></div><div class="stat"><div class="num"><span class="cnt" data-count="98">0</span><span class="suffix">%</span></div><div class="lbl" data-i18n="s4">Average Data Completeness</div></div></div>
+</div></div></section>
+<section id="skills"><div class="wrap"><div class="sec-head reveal"><div class="sec-tag" data-i18n="skills_tag">02 / Expertise</div><h2 class="sec-title"><span data-i18n="skills_title">Core Competencies</span> <em data-i18n="skills_what">What I Do</em></h2></div><div class="skills"><div class="card reveal"><div class="ico">📋</div><h3 data-i18n="sk1_t">Trial Operations</h3><div class="sub" data-i18n="sk1_s">Protocol execution & site management</div><div class="tags"><span class="tag" data-i18n="sk1_g0">Visit Scheduling</span><span class="tag" data-i18n="sk1_g1">Timeline</span><span class="tag" data-i18n="sk1_g2">Site Activation</span></div></div><div class="card reveal"><div class="ico">👥</div><h3 data-i18n="sk2_t">Subject Management</h3><div class="sub" data-i18n="sk2_s">Full-cycle subject care</div><div class="tags"><span class="tag" data-i18n="sk2_g0">Recruitment</span><span class="tag" data-i18n="sk2_g1">ICF</span><span class="tag" data-i18n="sk2_g2">Retention</span></div></div><div class="card reveal"><div class="ico">🗂️</div><h3 data-i18n="sk3_t">Data Management</h3><div class="sub" data-i18n="sk3_s">Quality & integrity by design</div><div class="tags"><span class="tag" data-i18n="sk3_g0">EDC</span><span class="tag" data-i18n="sk3_g1">SDV</span><span class="tag" data-i18n="sk3_g2">Query Mgmt</span></div></div><div class="card reveal"><div class="ico">⚖️</div><h3 data-i18n="sk4_t">Regulatory Compliance</h3><div class="sub" data-i18n="sk4_s">Audit-ready at every step</div><div class="tags"><span class="tag" data-i18n="sk4_g0">GCP / ICH-GCP</span><span class="tag" data-i18n="sk4_g1">Ethics</span><span class="tag" data-i18n="sk4_g2">NMPA</span></div></div><div class="card reveal"><div class="ico">🤝</div><h3 data-i18n="sk5_t">Team & Collaboration</h3><div class="sub" data-i18n="sk5_s">Leading and mentoring CRCs</div><div class="tags"><span class="tag" data-i18n="sk5_g0">Leadership</span><span class="tag" data-i18n="sk5_g1">Training</span><span class="tag" data-i18n="sk5_g2">Cross-functional</span></div></div><div class="card reveal"><div class="ico">🏥</div><h3 data-i18n="sk6_t">Project Experience</h3><div class="sub" data-i18n="sk6_s">Across phases & indications</div><div class="tags"><span class="tag" data-i18n="sk6_g0">Phase I–IV</span><span class="tag" data-i18n="sk6_g1">Multi-center</span><span class="tag" data-i18n="sk6_g2">Oncology</span></div></div><div class="card reveal"><div class="ico">💊</div><h3 data-i18n="sk7_t">Safety Reporting</h3><div class="sub" data-i18n="sk7_s">Vigilance & documentation</div><div class="tags"><span class="tag" data-i18n="sk7_g0">AE / SAE</span><span class="tag" data-i18n="sk7_g1">SOPs</span></div></div><div class="card reveal"><div class="ico">📑</div><h3 data-i18n="sk8_t">Source Data Verification</h3><div class="sub" data-i18n="sk8_s">Traceable, reproducible evidence</div><div class="tags"><span class="tag" data-i18n="sk8_g0">SDV</span><span class="tag" data-i18n="sk8_g1">CRF / eCRF</span></div></div><div class="card reveal"><div class="ico">🔬</div><h3 data-i18n="sk9_t">Inspection Readiness</h3><div class="sub" data-i18n="sk9_s">Confidence under scrutiny</div><div class="tags"><span class="tag" data-i18n="sk9_g0">NMPA</span><span class="tag" data-i18n="sk9_g1">Monitoring</span><span class="tag" data-i18n="sk9_g2">Audit</span></div></div></div></div></section>
+<section id="philosophy"><div class="wrap"><div class="sec-head reveal"><div class="sec-tag" data-i18n="phil_tag">03 / Philosophy</div><h2 class="sec-title"><span data-i18n="phil_title">How I Work</span> <em data-i18n="phil_principles">Principles</em></h2></div><div class="philosophy"><div class="phil reveal"><div class="n">🛡️</div><div><h4 data-i18n="p1h">Subject Safety First</h4><p data-i18n="p1p">Subject rights and safety come above all; informed consent must be genuine, adequate, and understood.</p></div></div><div class="phil reveal"><div class="n">⚖️</div><div><h4 data-i18n="p2h">Compliance as Foundation</h4><p data-i18n="p2p">GCP is the baseline; data completeness and traceability are the lifeblood of clinical research.</p></div></div><div class="phil reveal"><div class="n">🔄</div><div><h4 data-i18n="p3h">Process is Quality</h4><p data-i18n="p3p">Standardized SOPs plus continuous improvement build quality into every step.</p></div></div><div class="phil reveal"><div class="n">🔍</div><div><h4 data-i18n="p4h">Details Decide Outcomes</h4><p data-i18n="p4p">Every enrollment, consent, and data point must withstand monitoring and audit.</p></div></div></div></div></section>
+<section id="projects"><div class="wrap"><div class="sec-head reveal"><div class="sec-tag" data-i18n="work_tag">04 / Selected Work</div><h2 class="sec-title"><span data-i18n="work_title">Work & Milestones</span> <em data-i18n="work_high">Highlights</em></h2><p style="color:var(--muted);font-size:14px;margin-top:14px" data-i18n="work_note">Each card opens a detailed case study with metrics, methods, and results.</p></div><div class="projects"><a href="projects/multi-center-phase-iii.html" class="proj reveal"><div class="ptop"><h3 data-i18n="pj1t">Multi-Center Phase III Trial</h3><span class="arrow">↗</span></div><p data-i18n="pj1_d">Led site operations for a 12-center, 420-subject Phase III oncology trial — from activation through database lock — delivering 118% of the enrollment target and finishing six weeks ahead of schedule.</p><div class="kw"><span data-i18n="pj1_k0">Multi-center</span><span data-i18n="pj1_k1">Phase III</span><span data-i18n="pj1_k2">Oncology</span></div><span class="cta" data-i18n="cta">View case study →</span></a><a href="projects/nmpa-inspection-readiness.html" class="proj reveal"><div class="ptop"><h3 data-i18n="pj2t">NMPA Inspection Readiness</h3><span class="arrow">↗</span></div><p data-i18n="pj2_d">Prepared a Phase III trial for NMPA registration inspection — zero major findings across 2,600+ pages of essential documents, with three minor observations closed on site.</p><div class="kw"><span data-i18n="pj2_k0">NMPA</span><span data-i18n="pj2_k1">Registration Inspection</span><span data-i18n="pj2_k2">Zero Major Findings</span></div><span class="cta" data-i18n="cta">View case study →</span></a><a href="projects/subject-retention-program.html" class="proj reveal"><div class="ptop"><h3 data-i18n="pj3t">Subject Retention Program</h3><span class="arrow">↗</span></div><p data-i18n="pj3_d">Designed a multi-channel retention program that lifted visit completion from 85% to 95% across 360 active subjects — cutting dropout by 40% in a long-term follow-up trial.</p><div class="kw"><span data-i18n="pj3_k0">Retention</span><span data-i18n="pj3_k1">Compliance</span><span data-i18n="pj3_k2">Subject Engagement</span></div><span class="cta" data-i18n="cta">View case study →</span></a><a href="projects/crc-team-sop-framework.html" class="proj reveal"><div class="ptop"><h3 data-i18n="pj4t">CRC Team SOP Framework</h3><span class="arrow">↗</span></div><p data-i18n="pj4_d">Authored 18 SOPs and a structured onboarding program that cut new-CRC ramp-up from six weeks to three — across a 15-person team, with a 100% internal audit pass rate.</p><div class="kw"><span data-i18n="pj4_k0">Leadership</span><span data-i18n="pj4_k1">Training</span><span data-i18n="pj4_k2">SOP</span></div><span class="cta" data-i18n="cta">View case study →</span></a><a href="projects/edc-data-quality.html" class="proj reveal"><div class="ptop"><h3 data-i18n="pj5t">EDC Data Quality Management</h3><span class="arrow">↗</span></div><p data-i18n="pj5_d">Built a proactive data-quality workflow that cut EDC queries by 45%, reached 98% data completeness, and locked the database three weeks ahead of schedule.</p><div class="kw"><span data-i18n="pj5_k0">EDC</span><span data-i18n="pj5_k1">Data Quality</span><span data-i18n="pj5_k2">SDV</span></div><span class="cta" data-i18n="cta">View case study →</span></a><a href="projects/regulatory-submission-support.html" class="proj reveal"><div class="ptop"><h3 data-i18n="pj6t">Regulatory Submission Support</h3><span class="arrow">↗</span></div><p data-i18n="pj6_d">Supported eight ethics and regulatory submissions with a 100% first-pass approval rate and a five-day average turnaround — across 1,200+ controlled documents.</p><div class="kw"><span data-i18n="pj6_k0">Ethics</span><span data-i18n="pj6_k1">Submissions</span><span data-i18n="pj6_k2">Documentation</span></div><span class="cta" data-i18n="cta">View case study →</span></a></div></div></section>
+<section id="opensource"><div class="wrap"><div class="sec-head reveal"><div class="sec-tag" data-i18n="os_tag">05 / Open Source</div><h2 class="sec-title"><span data-i18n="os_title">Tools & Demos</span> <em data-i18n="os_high">Built for CRCs</em></h2><p style="color:var(--muted);font-size:14px;margin-top:14px" data-i18n="os_note">Three bilingual (EN / 中文) projects built from real CRC pain points — all data synthetic or from public standards, all MIT licensed.</p></div><div class="projects">
+<a href="https://ms-seven.github.io/clinical-trial-glossary/" class="proj reveal"><div class="ptop"><h3 data-i18n="os1t">Clinical Research Glossary</h3><span class="arrow">↗</span></div><p data-i18n="os1_d">112 bilingual trial terms across 7 categories — searchable, filterable, with practical "in practice" notes for CRCs. Switch EN / 中文 in one click.</p><div class="kw"><span data-i18n="os1_k0">112 Terms</span><span data-i18n="os1_k1">Bilingual</span><span data-i18n="os1_k2">Reference</span></div><span class="cta" data-i18n="os_cta">Open project →</span></a>
+<a href="https://ms-seven.github.io/visit-window-calculator/" class="proj reveal"><div class="ptop"><h3 data-i18n="os2t">Visit Window Calculator</h3><span class="arrow">↗</span></div><p data-i18n="os2_d">A zero-dependency Python CLI that computes protocol visit windows and flags out-of-window visits — full EN / 中文 output for reports and CSV.</p><div class="kw"><span data-i18n="os2_k0">Python</span><span data-i18n="os2_k1">CLI</span><span data-i18n="os2_k2">GCP</span></div><span class="cta" data-i18n="os_cta">Open project →</span></a>
+<a href="https://ms-seven.github.io/trial-dashboard-demo/dashboard.html" class="proj reveal"><div class="ptop"><h3 data-i18n="os3t">Trial Operations Dashboard</h3><span class="arrow">↗</span></div><p data-i18n="os3_d">An interactive, fully synthetic Phase III monitoring dashboard — enrolment, site performance, retention and data quality, with an EN / 中文 toggle.</p><div class="kw"><span data-i18n="os3_k0">Plotly</span><span data-i18n="os3_k1">Dashboard</span><span data-i18n="os3_k2">Synthetic</span></div><span class="cta" data-i18n="os_cta">Open project →</span></a>
+</div></div></section>
+<section id="timeline"><div class="wrap"><div class="sec-head reveal"><div class="sec-tag" data-i18n="tl_tag">06 / Journey</div><h2 class="sec-title"><span data-i18n="tl_title">Career Journey</span> <em data-i18n="tl_milestones">Milestones</em></h2></div><div class="timeline"><div class="tl reveal"><div class="node">🌱</div><div><div class="yr" data-i18n="tl1y">FOUNDATION</div><h4 data-i18n="tl1h">First Years as a CRC</h4><p data-i18n="tl1p">Built solid grounding in GCP, protocol execution, and subject management at the site level.</p></div></div><div class="tl reveal"><div class="node">📈</div><div><div class="yr" data-i18n="tl2y">GROWTH</div><h4 data-i18n="tl2h">Multi-Center Trials</h4><p data-i18n="tl2p">Expanded into multi-center operations, data management, and cross-functional coordination.</p></div></div><div class="tl reveal"><div class="node">🔥</div><div><div class="yr" data-i18n="tl3y">EXCELLENCE</div><h4 data-i18n="tl3h">Inspection & Quality</h4><p data-i18n="tl3p">Led inspection readiness and quality initiatives with zero major findings.</p></div></div><div class="tl reveal"><div class="node">👑</div><div><div class="yr" data-i18n="tl4y">LEADERSHIP</div><h4 data-i18n="tl4h">CRC Supervisor</h4><p data-i18n="tl4p">Lead and mentor CRC teams, building SOP frameworks and a culture of data integrity.</p></div></div></div></div></section>
+<footer><div class="wrap"><div class="big"><span data-i18n="foot1">Built with</span> <span data-i18n="foot1b">integrity</span> <span data-i18n="foot1c">& care</span></div><div>© 2026 <span data-i18n="name">Ms. Seven</span> · <span data-i18n="foot2">Dedicated to subject safety and data integrity.</span></div><div style="margin-top:14px"><a href="https://github.com/ms-seven" style="color:var(--green)">GitHub</a> · <a href="#about" style="color:var(--muted)" data-i18n="btn_more">Learn More ↑</a></div></div></footer>
+<script>
+var typedData={en:["Clinical Research Coordinator", "CRC Supervisor | 10+ Years", "GCP & Data Integrity", "Multi-Center Trial Expert"],zh:["临床试验协调员", "CRC 主管 | 10+ 年经验", "GCP 与数据完整性", "多中心试验专家"]};
+var el=document.getElementById('typed'),pi=0,ci=0,deleting=false,phase=[];
+window.restartTyped=function(arr){phase=arr||typedData.en;pi=0;ci=0;deleting=false;if(el)el.textContent='';};
+function currentTyped(){var l=localStorage.getItem('site-lang')||'en';return (l==='zh'?typedData.zh:typedData.en);}
+function type(){if(!phase.length)phase=currentTyped();var full=phase[pi]||'';if(!deleting){el.textContent=full.slice(0,++ci);if(ci===full.length){deleting=true;setTimeout(type,1800);return}}else{el.textContent=full.slice(0,--ci);if(ci===0){deleting=false;pi=(pi+1)%phase.length}}setTimeout(type,deleting?45:90)}
+type();
+var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');obs.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(n){obs.observe(n)});
+function runCount(el){if(el.dataset.done)return;el.dataset.done='1';var target=parseInt(el.getAttribute('data-count'),10),dur=1400,start=performance.now();function frame(now){var p=Math.min((now-start)/dur,1),eased=1-Math.pow(1-p,3);el.textContent=Math.round(target*eased).toLocaleString();if(p<1){requestAnimationFrame(frame)}else{el.textContent=target.toLocaleString();el.dataset.done='2'}}requestAnimationFrame(frame)}
+var cntObs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){runCount(e.target);cntObs.unobserve(e.target)}})},{threshold:.25});
+document.querySelectorAll('.cnt').forEach(function(el){cntObs.observe(el)});
+setTimeout(function(){document.querySelectorAll('.cnt').forEach(function(el){if(el.dataset.done!=='2'){el.textContent=parseInt(el.getAttribute('data-count'),10).toLocaleString();el.dataset.done='2'}})},3000);
+</script>
+<script src="i18n.js"></script>
+</body></html>
